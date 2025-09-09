@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>2D_Scene_Rendering_Assign_1</title>
+    <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1" />
+    <script type="text/javascript" src="glMatrix-0.9.5.min.js"></script>
+    <script type="text/javascript" src="2D_Scene.js"></script>
+    <style>
+      body {
+        margin: 0;
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+        
+      }
+
+      .row {
+        display: flex;
+        flex-direction: column; /* stack canvas and buttons vertically */
+        align-items: center;
+        gap: 20px; /* space between canvas and buttons */
+      }
+
+      canvas {
+        display: block;
+      }
+
+
+      button {
+        margin: 5px;
+        padding: 10px 15px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body onload="webGLStart();">
+    <div class="row">
+      <canvas
+          id="2D_Scene"
+          style="border:2px solid black;"
+          width="900"
+          height="900"
+      ></canvas>
+
+
+      <div class="column">
+        <h4>Change Draw Mode:</h4>
+        <button onclick="changeView('point')">Point View</button>
+        <button onclick="changeView('wireframe')">Wireframe View</button>
+        <button onclick="changeView('solid')">Solid View</button>
+      </div>
+    </div>
+  </body>
+</html>
